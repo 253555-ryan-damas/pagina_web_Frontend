@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8000/api/v1";
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000/api/v1";
 const TOKEN_STORAGE_KEY = "cms_token";
 const TOKEN_EXP_STORAGE_KEY = "cms_token_exp";
 
